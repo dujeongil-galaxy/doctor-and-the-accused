@@ -1,10 +1,17 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: 77840c0d10b9120e4d10f3d78a18c28a_6efc1ea7fbbe11f1b7a2525400f8a581
+    ReservedCode1: uSQuwRNlKlPQyjBj9w/yJYV08GptV4y9DnRYlsfQeu4tbjkiBMIZp5OBlk3NoxUe22fgsannSNHAruR7kZPvpzBG7ISUhNPqBrDDfY4rYc6JUwfJnkIco8I2S53LYW6+3nIHwhiKAYxI8O+CBQJvPLqdR2j4F33NFyS1O068nYRTNQz1nnG+hlvnWMQ=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_6efc1ea7fbbe11f1b7a2525400f8a581
+    ReservedCode2: uSQuwRNlKlPQyjBj9w/yJYV08GptV4y9DnRYlsfQeu4tbjkiBMIZp5OBlk3NoxUe22fgsannSNHAruR7kZPvpzBG7ISUhNPqBrDDfY4rYc6JUwfJnkIco8I2S53LYW6+3nIHwhiKAYxI8O+CBQJvPLqdR2j4F33NFyS1O068nYRTNQz1nnG+hlvnWMQ=
+---
+
 # doctor-and-the-accused
 
 一个单页伦理辨析站点：一边是失去女儿的母亲，一边是命悬一线的嫌疑人，医生的救治判断该依据什么。
-
-- 线上地址：https://dujeongil-galaxy.github.io/doctor-and-the-accused/
-- 仓库：https://github.com/dujeongil-galaxy/doctor-and-the-accused
-- 讨论与投稿：https://github.com/dujeongil-galaxy/doctor-and-the-accused/issues
 
 ## 页面结构
 
@@ -37,3 +44,4 @@ python -m http.server 8080
 ## 部署
 
 GitHub Pages，`main` 分支根目录发布，含 `.nojekyll`，无需构建。
+*（内容由AI生成，仅供参考）*
