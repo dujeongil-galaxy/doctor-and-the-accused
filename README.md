@@ -39,10 +39,11 @@
 
 - 每条观点下三档：赞同 / 保留 / 反对；再次点击同一档即为取消，计数随之回退。
 - 结果写入 `localStorage`，键为 `doctor-vote-counts-v1`（计数）与 `doctor-vote-mine-v1`（我的选择），只在本机可见，换浏览器或清缓存即丢。
+- 从一档换到另一档时，原来那档的计数自动回退一格，不会重复累加。
 
 **提交（进仓库）**
 
-- 每条观点下的「提交到 GitHub」按固定格式拼好 Issue 新建页：标签 `vote`，标题形如 `[投票] 观点三 · 程序正义 · 赞同`，正文带理由栏。
+- 每条观点下的「提交到 GitHub」按固定格式拼好 Issue 新建页：标签 `vote`，标题形如 `[投票] 观点三 · 程序正义 · 赞同`；正文自动写入观点编号、观点主张、当前选择、页面地址与提交时间，末尾留出补充理由的位置。
 - 「提交新观点」走 Issue 表单模板，字段为主张（必填）、论证（必填）、依据来源（可选），以及"不含人身攻击、不把未经审判的人直接认定为罪犯"的确认项（必选）。
 - 仓库开启了空白 Issue，保证上面预填的链接能直接落到表单。
 - 入库的 Issue 由站长人工审阅后整理进页面，不做自动抓取。
@@ -76,10 +77,24 @@ python -m http.server 8080
 
 GitHub Pages，`main` 分支根目录发布，含 `.nojekyll`，没有构建步骤：改完文件提交推送即生效。
 
+## 页面内置的 SEO 信息
+
+都在 `index.html` 头部写好了，日常不用动：
+
+| 项 | 内容 |
+| --- | --- |
+| 标题与描述 | 标题即情境问题本身；description 交代页面在辨析什么、收录什么 |
+| canonical | 指向本站 Pages 地址，避免镜像页被重复收录 |
+| Open Graph / Twitter Card | 分享时的标题、描述与卡片类型 |
+| Article JSON-LD | 结构化数据，声明为文章类型页面 |
+| robots meta | `index, follow, max-image-preview:large` |
+| theme-color / favicon | 深色主题色与站点图标 |
+| `sitemap.xml` / `robots.txt` | 单条 URL 的站点地图；允许全站抓取并给出地图位置 |
+
 ## 维护约定
 
 - 新增一条观点：先在 `index.html` 加观点卡片并挂上对应投票按钮，再到 `vote.yml` 的「针对哪条观点」下拉补同名选项，两处编号与名称必须一致。
 - 改动观点措辞：同步改 `vote.yml` 选项，否则新表单与历史 Issue 对不上。
 - 每次上线记进 `CHANGELOG.md`。
+- 换域名或改仓库名：`index.html` 里的 `PAGE_URL`、`sitemap.xml`、`robots.txt` 的 Sitemap 行、`.github/ISSUE_TEMPLATE/config.yml` 的联系入口要一起改，漏一处就会留下指向旧地址的链接。
 
-*（内容由AI生成，仅供参考）*
