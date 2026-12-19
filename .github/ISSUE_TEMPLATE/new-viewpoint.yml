@@ -1,0 +1,38 @@
+name: 提交新观点
+description: 提交一条有论证的观点，供页面收录
+title: "[观点] "
+labels: ["viewpoint"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本页只收录**有论证、有立场**的表达。辱骂、扣帽子、人身攻击、无依据的事实指控不予收录。
+  - type: textarea
+    id: claim
+    attributes:
+      label: 你的主张
+      description: 一句话说清你认为应该怎样。
+      placeholder: 例：医生的救治判断只应依据病情与规范。
+    validations:
+      required: true
+  - type: textarea
+    id: argument
+    attributes:
+      label: 你的论证
+      description: 为什么这个主张成立？可以说推理、类比、反例。
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 依据来源（可选）
+      description: 法规条文、伦理规范、公开报道等。
+    validations:
+      required: false
+  - type: checkboxes
+    id: pledge
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我确认内容不含人身攻击，也不把未经审判的人直接认定为罪犯。
+          required: true
