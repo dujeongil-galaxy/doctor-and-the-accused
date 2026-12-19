@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 77840c0d10b9120e4d10f3d78a18c28a_6efc1ea7fbbe11f1b7a2525400f8a581
-    ReservedCode1: uSQuwRNlKlPQyjBj9w/yJYV08GptV4y9DnRYlsfQeu4tbjkiBMIZp5OBlk3NoxUe22fgsannSNHAruR7kZPvpzBG7ISUhNPqBrDDfY4rYc6JUwfJnkIco8I2S53LYW6+3nIHwhiKAYxI8O+CBQJvPLqdR2j4F33NFyS1O068nYRTNQz1nnG+hlvnWMQ=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_6efc1ea7fbbe11f1b7a2525400f8a581
-    ReservedCode2: uSQuwRNlKlPQyjBj9w/yJYV08GptV4y9DnRYlsfQeu4tbjkiBMIZp5OBlk3NoxUe22fgsannSNHAruR7kZPvpzBG7ISUhNPqBrDDfY4rYc6JUwfJnkIco8I2S53LYW6+3nIHwhiKAYxI8O+CBQJvPLqdR2j4F33NFyS1O068nYRTNQz1nnG+hlvnWMQ=
----
-
 # doctor-and-the-accused
 
 一个单页伦理辨析站点。情境是：一位母亲刚刚失去女儿，被卷入这起事件的嫌疑人此刻命悬一线躺在急诊台上，医生该怎么选。页面不去回答"坏人该不该救"这个被偷换过的题目，只收录能把问题拉回清楚位置的论证。
@@ -92,18 +81,5 @@ GitHub Pages，`main` 分支根目录发布，含 `.nojekyll`，没有构建步�
 - 新增一条观点：先在 `index.html` 加观点卡片并挂上对应投票按钮，再到 `vote.yml` 的「针对哪条观点」下拉补同名选项，两处编号与名称必须一致。
 - 改动观点措辞：同步改 `vote.yml` 选项，否则新表单与历史 Issue 对不上。
 - 每次上线记进 `CHANGELOG.md`。
-
-## 关于文件头部的 AIGC 标识
-
-`README.md`、`CHANGELOG.md` 等文件开头有一段 YAML 形式的 `AIGC` 块，是内容的 AI 生成显式标识，不是正文，也不参与页面渲染。
-
-| 字段 | 含义 |
-| --- | --- |
-| `Label` | 标识类型，`1` 表示 AI 生成合成内容 |
-| `ContentProducer` / `ProduceID` | 制作方编号与这条内容的唯一编号 |
-| `ContentPropagator` / `PropagateID` | 传播方编号与传播编号 |
-| `ReservedCode1` / `ReservedCode2` | 平台预留的校验码 |
-
-保留即可，不要手写或改写其中的编号；正文改动不需要动它。
 
 *（内容由AI生成，仅供参考）*
